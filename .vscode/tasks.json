@@ -1,0 +1,12 @@
+{
+    "version": "2.0.0",
+    "tasks": [{
+        "label": "Lab2_13",
+        "type": "process",
+        "command": "g++",
+        "args": ["-std=c++17", "-Wall", "-Wextra", "main.cpp", "NOTE.cpp", "Book.cpp", "Text.cpp", "-o", "Lab2_13.exe"],
+        "options": {"cwd": "${workspaceFolder}"},
+        "group": {"kind": "build", "isDefault": true},
+        "problemMatcher": ["$gcc"]
+    }]
+}
